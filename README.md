@@ -1,5 +1,5 @@
 # Mr.Whisper-Revived-2026
-This repository contains the robot code for Mr. Whisper(TANK DRIVE BOT), our demonstration robot originally developed for the 2023 FIRST Robotics Competition season, CHARGED UP! The robot code has been updated to use 2026 WPILib, allowing the robot to remain functional and useful for demonstrations, educational activities, programming practice, and training new members of our robotics team.
+This repo contains the robot code for Mr. Whisper(TANK DRIVE BOT), our demonstration robot originally developed for the 2023 FIRST Robotics Competition season, CHARGED UP! The robot code has been updated to use 2026 WPILib, allowing the robot to remain functional and useful for demonstrations, educational activities, programming practice, and training new members of our robotics team.
 
 As far as we are currently aware, this will likely be the final major update to this repository due to the upcoming transition to SystemCore for the 2027 FIRST Robotics Competition season. However, minor updates, bug fixes, or documentation improvements may still be made if necessary to maintain the robot's functionality.
 
